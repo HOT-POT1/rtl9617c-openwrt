@@ -356,6 +356,7 @@
 				reg = <8>;
 				label = "LED_WLAN_2G";
 				active-low;
+				linux,default-trigger = "phy0radio";
 			};
 		};
 	};
